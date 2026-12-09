@@ -238,8 +238,8 @@ grid on;
 ax = gca;
 ax.FontSize = 24;
 
-legend(ax, h, 'v=0', 'v=0.2', 'v=0.3', 'v=0.35', 'v=0.4', ...
-    'Location', 'southeast', 'FontSize', 24);
+legend(ax, h, '$v=0$', '$v=0.2$', '$v=0.3$', '$v=0.35$', '$v=0.4$', ...
+    'Location', 'southeast', 'FontSize', 24, 'Interpreter', 'latex');
 
 %% 8. Two-stage SIRS model with vaccination
 
