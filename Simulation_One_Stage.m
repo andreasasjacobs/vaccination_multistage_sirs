@@ -77,9 +77,10 @@ plot(t_nv, y_nv(:,1), 'r--', 'LineWidth', 3);
 plot(t_nv, y_nv(:,2), 'm--', 'LineWidth', 3);
 plot(t_nv, y_nv(:,3), 'b--', 'LineWidth', 3);
 
-legend('S', 'I_1', 'R', 'S (no vaccine)', 'I_1 (no vaccine)', ...
-    'R (no vaccine)', 'Location', 'east', 'FontSize', 32, ...
-    'Interpreter', 'tex');
+legend('$S$', '$I_1$', '$R$', ...
+    '$S$ (no vaccine)', '$I_1$ (no vaccine)', ...
+    '$R$ (no vaccine)', 'Location', 'east', ...
+    'FontSize', 32, 'Interpreter', 'latex');
 xlabel('Time', 'FontSize', 24);
 ylabel('Population', 'FontSize', 24);
 grid on;
@@ -109,7 +110,8 @@ end
 
 grid on;
 hold off;
-legend('v=0', 'v=0.1', 'v=0.2', 'v=0.4', 'v=1', 'FontSize', 24);
+legend('$v=0$', '$v=0.1$', '$v=0.2$', '$v=0.4$', '$v=1$', ...
+    'FontSize', 24, 'Interpreter', 'latex');
 xlabel('Time', 'FontSize', 24);
 ylabel('Infected population', 'FontSize', 24);
 ax = gca;
