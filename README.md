@@ -20,6 +20,9 @@ This repository contains the MATLAB code corresponding to the manuscript
 - INPUT: System parameters. The basic simulation corresponds to the values in Table 1 of the manuscript.
 - OUTPUT: Simulation results for the two-stage SIRS model, including graphs for the DFE and EE and varrying vaccination rate.
 
+## 5. Diphtheria_Outbreak
+- This folder contains the MATLAB files used to perform parameter estimation, fit the single-stage and two-stage models to the reported global diphtheria case data, and generate the corresponding figures presented in Section 6 of the manuscript.
+
 ---
 
 # Notes
